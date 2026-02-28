@@ -23,6 +23,99 @@ I've now also added several '-stats-' files for both men and women. These contai
 
 New matches are submitted several times per week. As the project continues to grow, I will update these files periodically, approximately once per 100 additional matches. Follow me on Twitter[5] for updates on new matches and other improvements to the database.
 
+## Updating local data
+
+If you only want the newest CSV/XLSM files from this repository, pull the latest commits from your remote.
+
+This repository includes a helper script:
+
+```bash
+./scripts/update_data.sh
+```
+
+By default it updates from `origin` (its default branch), fast-forward only, and then prints which data files changed. You can pass a different remote as the first argument:
+
+```bash
+./scripts/update_data.sh upstream
+```
+
+
+If you prefer a beginner-friendly checklist in Portuguese:
+
+### Atualização rápida (para quem não programa)
+
+1. Abra o terminal na pasta deste repositório.
+2. Rode este comando:
+
+```bash
+./scripts/update_data.sh
+```
+
+3. Pronto: o script atualiza os dados e mostra os arquivos que mudaram.
+
+If you want to see help text:
+
+```bash
+./scripts/update_data.sh --help
+```
+
+### Estou perdido: passo a passo (iniciante total)
+
+#### Opção A: você já baixou este repositório
+
+1. Abra o terminal.
+2. Vá até a pasta do projeto. Exemplo:
+
+```bash
+cd /caminho/onde/voce/baixou/tennis_MatchChartingProject
+```
+
+3. Confira se está na pasta certa (deve aparecer `README.md`):
+
+```bash
+ls
+```
+
+4. Rode a atualização:
+
+```bash
+./scripts/update_data.sh
+```
+
+5. Resultado esperado:
+   - Se aparecer `Nenhuma atualização encontrada.`: já está atualizado.
+   - Se aparecer `Atualizado: ...`: entrou dado novo.
+
+#### Opção B: você ainda NÃO baixou o repositório
+
+1. Instale o Git (uma vez só).
+2. No terminal, escolha uma pasta e baixe o projeto:
+
+```bash
+git clone https://github.com/JeffSackmann/tennis_MatchChartingProject.git
+cd tennis_MatchChartingProject
+```
+
+3. Rode a atualização:
+
+```bash
+./scripts/update_data.sh
+```
+
+#### Se der erro de permissão
+
+```bash
+chmod +x scripts/update_data.sh
+./scripts/update_data.sh
+```
+
+#### Se quiser ajuda do próprio script
+
+```bash
+./scripts/update_data.sh --help
+```
+
+
 # License
 
 <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/"><img alt="Creative Commons License" style="border-width:0" src="https://i.creativecommons.org/l/by-nc-sa/4.0/88x31.png" /></a><br /><span xmlns:dct="http://purl.org/dc/terms/" href="http://purl.org/dc/dcmitype/Dataset" property="dct:title" rel="dct:type">Crowdsourced shot-by-shot professional tennis data</span> by <a xmlns:cc="http://creativecommons.org/ns#" href="http://www.tennisabstract.com/charting/meta.html" property="cc:attributionName" rel="cc:attributionURL">The Tennis Abstract Match Charting Project</a> is licensed under a <a rel="license" href="http://creativecommons.org/licenses/by-nc-sa/4.0/">Creative Commons Attribution-NonCommercial-ShareAlike 4.0 International License</a>.<br />Based on a work at <a xmlns:dct="http://purl.org/dc/terms/" href="https://github.com/JeffSackmann/tennis_MatchChartingProject" rel="dct:source">https://github.com/JeffSackmann/tennis_MatchChartingProject</a>
